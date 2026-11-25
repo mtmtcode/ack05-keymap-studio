@@ -2,6 +2,8 @@
 
 XPPen ACK05 の Karabiner-Elements 用キーマップを、ブラウザ内で編集するツールです。サーバーやインストールは不要です。
 
+![ACK05 Keymap Studio の画面](docs/screenshot.png)
+
 ## 使い方
 
 1. `index.html` をブラウザで開きます。
